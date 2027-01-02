@@ -1,10 +1,10 @@
 {
-  "versionCode": 74,
-  "versionName": "4.5.0",
-  "fileName": "PrismKaleido-Android-v4.5.0.apk",
-  "apkUrl": "PrismKaleido-Android-v4.5.0.apk",
-  "sha256": "e3c518dcb19085ab95f6d2948e0993b1f1ea3ab763a6ea4f82beb41cfc6f4f8d",
-  "size": 7509751,
+  "versionCode": 75,
+  "versionName": "4.6.0",
+  "fileName": "PrismKaleido-Android-v4.6.0.apk",
+  "apkUrl": "PrismKaleido-Android-v4.6.0.apk",
+  "sha256": "879dc4c1296d8cc9c9b134f4af092b6b0cb37c498229ccbe4b972b2b3fb3c7bb",
+  "size": 9375257,
   "hotfix": {
     "version": "",
     "files": {}
